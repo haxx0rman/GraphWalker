@@ -1,0 +1,52 @@
+[project]
+name = "graphwalker"
+version = "0.1.0"
+description = "A general use tool for traversing knowledge graphs with mind-map style exploration and core node identification"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "lightrag-hku>=1.4.0",
+    "numpy>=1.24.0",
+    "networkx>=3.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0",
+    "pytest-asyncio>=0.21.0",
+    "black>=23.0",
+    "isort>=5.12",
+    "mypy>=1.0",
+]
+
+examples = [
+    "matplotlib>=3.7.0",
+    "jupyter>=1.0.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/yourusername/graphwalker"
+Repository = "https://github.com/yourusername/graphwalker"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.black]
+line-length = 88
+target-version = ['py311']
+
+[tool.isort]
+profile = "black"
+line_length = 88
+
+[tool.mypy]
+python_version = "3.11"
+warn_return_any = true
+warn_unused_configs = true
+disallow_untyped_defs = true
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]
+python_files = ["test_*.py"]
