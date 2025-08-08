@@ -8,3 +8,8 @@ wheels/
 
 # Virtual environments
 .venv
+
+# Knowledge graph data files (large generated files)
+knowledge_graph/
+*.index
+*.graphml
