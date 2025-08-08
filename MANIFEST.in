@@ -1,0 +1,25 @@
+include README.md
+include LICENSE
+include CHANGELOG.md
+include pyproject.toml
+include *.py
+
+recursive-include graphwalker *.py
+recursive-include examples *.py *.json *.md
+recursive-include tests *.py
+recursive-include docs *.md *.rst
+
+# Exclude development and cache files
+global-exclude *.pyc
+global-exclude __pycache__
+global-exclude .git*
+global-exclude .DS_Store
+global-exclude *.egg-info
+global-exclude dist
+global-exclude build
+global-exclude .pytest_cache
+global-exclude .mypy_cache
+global-exclude .coverage
+
+# Include package data
+recursive-include graphwalker/data *.json

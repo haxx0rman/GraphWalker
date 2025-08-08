@@ -1,8 +1,28 @@
 [project]
 name = "graphwalker"
-version = "0.1.0"
-description = "A general use tool for traversing knowledge graphs with mind-map style exploration and core node identification"
+version = "1.0.0"
+description = "Advanced multi-graph knowledge traversal system with extreme performance optimization"
 readme = "README.md"
+license = { text = "MIT" }
+authors = [
+    { name = "Michael" }
+]
+keywords = [
+    "knowledge-graph", 
+    "graph-traversal", 
+    "lightrag", 
+    "multi-graph", 
+    "graph-splitting"
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+]
 requires-python = ">=3.11"
 dependencies = [
     "lightrag-hku>=1.4.0",
@@ -16,17 +36,22 @@ dev = [
     "pytest-asyncio>=0.21.0",
     "black>=23.0",
     "isort>=5.12",
-    "mypy>=1.0",
 ]
 
-examples = [
-    "matplotlib>=3.7.0",
-    "jupyter>=1.0.0",
-]
+[project.scripts]
+graphwalker = "graphwalker.cli:main"
 
-[project.urls]
-Homepage = "https://github.com/yourusername/graphwalker"
-Repository = "https://github.com/yourusername/graphwalker"
+[project.entry-points."graphwalker.backends"]
+lightrag = "graphwalker.lightrag_backend:LightRAGBackend"
+
+[project.entry-points."graphwalker.strategies"]
+mindmap = "graphwalker.traversal:MindMapStrategy"
+depth_first = "graphwalker.traversal:DepthFirstStrategy"
+breadth_first = "graphwalker.traversal:BreadthFirstStrategy"
+
+[project.entry-points."graphwalker.tree_strategies"]
+centrality_based = "graphwalker.tree_mapper:TreeMapper"
+random_walk = "graphwalker.tree_mapper:TreeMapper"
 
 [build-system]
 requires = ["hatchling"]
@@ -48,5 +73,3 @@ disallow_untyped_defs = true
 
 [tool.pytest.ini_options]
 asyncio_mode = "auto"
-testpaths = ["tests"]
-python_files = ["test_*.py"]

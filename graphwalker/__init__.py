@@ -28,6 +28,12 @@ __all__ = [
     "MultiGraphTraversal", "GraphScope", "MultiGraphTraversalResult"
 ]
 
+# CLI entry point
+def main():
+    """Entry point for the CLI."""
+    from .cli import main as cli_main
+    return cli_main()
+
 from .core import GraphWalker, Node, Edge, TraversalResult
 from .lightrag_backend import LightRAGBackend
 from .traversal import (
