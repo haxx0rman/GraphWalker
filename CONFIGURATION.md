@@ -14,6 +14,13 @@ GraphWalker supports extensive configuration through environment variables for o
 | `GRAPHWALKER_EXPORT_MAX_CONCEPTS` | 10000 | Maximum concepts for export operations |
 | `GRAPHWALKER_EXPORT_MAX_NODES` | 15000 | Maximum nodes for export traversals |
 | `GRAPHWALKER_INTERACTIVE_MAX_NODES` | 5000 | Maximum nodes for interactive exploration |
+| `GRAPHWALKER_MAX_WORKERS` | 100 | Number of parallel I/O worker threads |
+| `GRAPHWALKER_CPU_WORKERS` | 32 | Number of parallel CPU worker threads |
+| `GRAPHWALKER_TREE_MAX_DEPTH` | 10 | Maximum depth for tree mapping |
+| `GRAPHWALKER_TREE_MAX_BRANCHES` | 8 | Maximum branches per tree node |
+| `GRAPHWALKER_MAX_TREES` | 20 | Maximum number of pathway trees to create |
+| `GRAPHWALKER_MIN_SUBTREE_SIZE` | 3 | Minimum subtree size for tree mapping |
+| `GRAPHWALKER_MAX_PATHWAY_LENGTH` | 15 | Maximum length of knowledge pathways |
 
 ## Usage Examples
 

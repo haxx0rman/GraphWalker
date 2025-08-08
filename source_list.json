@@ -1,0 +1,44 @@
+{
+  "export_timestamp": "255058.738774928",
+  "total_sources": 3,
+  "total_nodes": 7301,
+  "total_edges": 6180,
+  "sources": [
+    {
+      "source_id": "Series7_LEM_3E_REV",
+      "name": "chunk-02d9a0db1116a750b44f57567918b0da",
+      "file_path": "lightrag_workspace/docs/Series7_LEM_3E_REV.md",
+      "node_count": 3456,
+      "edge_count": 889,
+      "node_types": {
+        "entity": 539,
+        "concept": 2917
+      },
+      "avg_importance": 0.0
+    },
+    {
+      "source_id": "cross_document",
+      "name": "chunk-69dd9c81e92e0734a84aa92316d2439d<SEP>chunk-89ec2c17249662c59c24a8307a87c056",
+      "file_path": "lightrag_workspace/docs/Series7_LEM_3E_REV.md<SEP>lightrag_workspace/docs/Option Volatility and Pricing_ Advanced Trading Strategies and Techniques - Sheldon Natenberg.md",
+      "node_count": 2022,
+      "edge_count": 4820,
+      "node_types": {
+        "concept": 1679,
+        "entity": 343
+      },
+      "avg_importance": 0.0
+    },
+    {
+      "source_id": "Option_Volatility_and_Pricing__Advanced_Trading_Strategies_and_Techniques___Sheldon_Natenberg",
+      "name": "chunk-5ba6fecae375fbeab8cd1b611f03bfe5",
+      "file_path": "lightrag_workspace/docs/Option Volatility and Pricing_ Advanced Trading Strategies and Techniques - Sheldon Natenberg.md",
+      "node_count": 1823,
+      "edge_count": 471,
+      "node_types": {
+        "entity": 113,
+        "concept": 1710
+      },
+      "avg_importance": 0.0
+    }
+  ]
+}

@@ -1,9 +1,32 @@
 """
-GraphWalker: A Python module for traversing knowledge graphs.
-
-This module provides tools for identifying core nodes and traversing
-knowledge graphs in a mind-map style fashion using LightRAG as the backend.
+GraphWalker: A powerful, domain-agnostic knowledge graph traversal library.
 """
+
+from .core import Node, Edge, NodeType, TraversalResult, GraphBackend, GraphWalker
+from .lightrag_backend import LightRAGBackend
+from .traversal import (
+    TraversalStrategy, 
+    DepthFirstStrategy, 
+    BreadthFirstStrategy, 
+    MindMapStrategy,
+    get_strategy
+)
+from .metrics import NodeImportanceCalculator
+from .tree_mapper import TreeMapper, TreeNode
+from .graph_splitter import GraphSplitter, SourceGraph
+from .multi_graph_traversal import MultiGraphTraversal, GraphScope, MultiGraphTraversalResult
+
+__version__ = "1.0.0"
+__all__ = [
+    "Node", "Edge", "NodeType", "TraversalResult", "GraphBackend", "GraphWalker",
+    "LightRAGBackend",
+    "TraversalStrategy", "DepthFirstStrategy", "BreadthFirstStrategy", "MindMapStrategy",
+    "get_strategy",
+    "NodeImportanceCalculator", 
+    "TreeMapper", "TreeNode",
+    "GraphSplitter", "SourceGraph",
+    "MultiGraphTraversal", "GraphScope", "MultiGraphTraversalResult"
+]
 
 from .core import GraphWalker, Node, Edge, TraversalResult
 from .lightrag_backend import LightRAGBackend
@@ -19,6 +42,7 @@ from .metrics import (
     CentralityMeasures,
     GraphMetrics
 )
+from .graph_splitter import GraphSplitter, SourceGraph
 
 __version__ = "0.1.0"
 __author__ = "GraphWalker Development Team"
@@ -36,5 +60,7 @@ __all__ = [
     "MindMapStrategy",
     "NodeImportanceCalculator",
     "CentralityMeasures",
-    "GraphMetrics"
+    "GraphMetrics",
+    "GraphSplitter",
+    "SourceGraph"
 ]
