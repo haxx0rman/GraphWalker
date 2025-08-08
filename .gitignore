@@ -9,7 +9,11 @@ wheels/
 # Virtual environments
 .venv
 
+# Package manager files
+uv.lock
+
 # Knowledge graph data files (large generated files)
 knowledge_graph/
+split_graphs/
 *.index
 *.graphml
